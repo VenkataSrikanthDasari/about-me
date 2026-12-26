@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Srikanth Dasari · Resume</title>
+  <meta name="claude:search" content="A printable one-column resume for a senior GIS developer, built from the same content as the portfolio site. It lists the overview, skills, work history with projects, education and certifications, and has buttons to print or save it as a PDF and to go back to the site.">
+  <meta name="description" content="Resume of Srikanth Dasari, senior GIS developer.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400&display=swap">
+  <link rel="stylesheet" href="css/resume.css">
+</head>
+<body>
+  <div class="bar">
+    <a class="btn" href="index.html">← Back to site</a>
+    <div class="bar-r">
+      <a class="btn" id="pdf-link" hidden target="_blank" rel="noopener">Download PDF ↓</a>
+      <button class="btn btn-dark" type="button" id="print-btn">Print or save as PDF</button>
+    </div>
+  </div>
+  <p class="print-hint" id="print-hint" role="status" hidden>Printing isn't available in this preview. Open the page in your browser and press Ctrl+P (or ⌘P on a Mac), then pick "Save as PDF".</p>
+
+  <article class="sheet" id="sheet">
+    <header class="r-head">
+      <div>
+        <h1 id="r-name">Srikanth Dasari</h1>
+        <p class="r-title" id="r-title"></p>
+      </div>
+      <ul class="r-contact" id="r-contact"></ul>
+    </header>
+
+    <section>
+      <h2>Overview</h2>
+      <ul class="r-bullets" id="r-overview"></ul>
+    </section>
+
+    <section>
+      <h2>Technical skills</h2>
+      <dl class="r-skills" id="r-skills"></dl>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div id="r-jobs"></div>
+    </section>
+
+    <section class="r-two">
+      <div>
+        <h2>Education</h2>
+        <ul id="r-edu"></ul>
+      </div>
+      <div>
+        <h2>Certifications</h2>
+        <ul class="r-bullets" id="r-certs"></ul>
+      </div>
+    </section>
+  </article>
+
+  <script src="js/data.js"></script>
+  <script src="js/resume.js"></script>
+</body>
+</html>
